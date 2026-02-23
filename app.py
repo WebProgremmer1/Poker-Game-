@@ -94,7 +94,7 @@ def check_input(num_cards):
 def random_cards(num_cards):
     arr = []
     lst_suits = ["♠", "♥", "♦", "♣"]
-    for _ in range(num_cards):
+    for i in range(num_cards):
         while True:
             card_num = random.randint(2, 14)
             suits = random.choice(lst_suits)
